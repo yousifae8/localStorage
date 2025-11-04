@@ -1,8 +1,14 @@
+localStorage.setItem("username", "joe")
+
+let user = localStorage.getItem("username")
+
+const userName = document.getElementById("userName")
+const showUserName = document.getElementById("showUserName")
 const parent = document.getElementById("parent");
 const addButton = document.getElementById("addButton");
 const textBar = document.getElementById("textBar");
 const removeButton = document.getElementById("removeButton");
-const clearButton = document.getElementById("clear");
+const removeLastButton = document.getElementById("removeLast");
 
 
 
@@ -21,9 +27,23 @@ function remove(){
     }
 }
 
+function removeLast(){
+    const paragraph = document.getElementsByClassName("items");
+    const len = paragraph.length
+    if(paragraph.length > 0){
+        parent.removeChild(paragraph[len - 1])
+    }
+}
+function showUser(){
+    
+    userName.innerHTML = user
+
+
+}
 
 
 
-
+showUserName.addEventListener("click", showUser)
+removeLastButton.addEventListener("click", removeLast)
 removeButton.addEventListener("click", remove)
 addButton.addEventListener("click", add)
