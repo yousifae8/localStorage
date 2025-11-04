@@ -5,4 +5,46 @@
 }
 #parent{
     text-align: center;
+    background-color: #272727;
+    padding: 20px;
+
+}
+body{
+    text-align: center;
+}
+#textBar{
+    width: 50%;
+    height: 30px;
+    border-radius: 5px;
+    border: 2px solid rgb(208, 123, 123);
+
+}
+.button{
+    width: 20%;
+    height: 30px;
+    border: 1px solid;
+    border-radius: 4px;
+
+
+}
+
+#addButton{
+    background-color: #1ed2c9;
+
+}
+#removeButton{
+background-color: #29e364;
+}
+
+#removeLast{
+background-color: #90d21e;
+}
+
+#showUserName{
+    background-color: #b62d3b;
+
+}
+#clear{
+    background-color: #2d64b6;
+
 }
