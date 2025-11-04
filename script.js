@@ -1,21 +1,29 @@
-let lorem = document.getElementById("lorem");
-let butTon = document.getElementById("butTon");
-let text = document.getElementById("text");
+const parent = document.getElementById("parent");
+const addButton = document.getElementById("addButton");
+const textBar = document.getElementById("textBar");
+const removeButton = document.getElementById("removeButton");
+const clearButton = document.getElementById("clear");
 
 
-function change(){
-    lorem.innerHTML = text.value;
+
+function add(){
+    const newItem = document.createElement("p")
+    newItem.innerHTML = textBar.value;
+    newItem.className = "items"
+    parent.appendChild(newItem)
+
 }
 
-butTon.addEventListener("click", change)
-
-let parrent = document.getElementById("parrent");
-let Two = document.getElementById("Two");
-
-function chan(){
-    const newpara = document.createElement("p");
-    newpara.innerHTML = textBox.value;
-    parrent.appendChild(newpara)
-    parrent.className = "child"
+function remove(){
+    const paragraph = document.getElementsByClassName("items");
+    if(paragraph.length > 0){
+        parent.removeChild(paragraph[0])
+    }
 }
-Two.addEventListener("click", chan)
+
+
+
+
+
+removeButton.addEventListener("click", remove)
+addButton.addEventListener("click", add)

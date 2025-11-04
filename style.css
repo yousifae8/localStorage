@@ -1,5 +1,8 @@
-.child {
-    color: burlywood;
-    font-size: 25;
+.items{
+    color: blueviolet;
+    font-size: 23px;
+    
+}
+#parent{
     text-align: center;
 }
